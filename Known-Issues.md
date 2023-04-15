@@ -8,7 +8,7 @@ Use d-spy or d-feet, connect to the **Session** bus and look for ``org.gnome.Set
 [[https://github.com/rseabra/smartcard-lock/blob/main/images/d-spy-getinsertedtokens.png]]
 
 **Good Status** With d-feet:
-[[https://github.com/rseabra/smartcard-lock/blob/main/images/d-feed-getinsertedtokens.png]]
+[[https://github.com/rseabra/smartcard-lock/blob/main/images/d-feet-getinsertedtokens.png]]
 
 **Bad Status** 
 If you get something like the result below, an empty object list, then there's some problem because neither D-Bus not GNOME can detect any token:
