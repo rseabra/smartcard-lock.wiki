@@ -34,3 +34,5 @@ pcsc-shared
 disable-ccid
 [user@localhost ~]$ 
 ```
+
+I suspect that the concurrency between gpg and pcsc where the root of the issue, telling gpg to behave because the device is shared with pcsc solved the issue.
