@@ -18,9 +18,7 @@ Use d-spy or d-feet, connect to the **Session** bus and look for ``org.gnome.Set
 If you get something like the result below, an empty object list, then there's some problem because neither D-Bus not GNOME can detect any token:
 [[https://github.com/rseabra/smartcard-lock/blob/main/images/empty-list-example.png]]
 
-# Known Issues
-
-## Nothing happens when token is removed!
+## Known Issue: nothing happens when token is removed, what is going on?
 
 It is possible that your setup is not recognizing the token as being inserted. See the FAQ above to learn how to check.
 
@@ -35,4 +33,4 @@ disable-ccid
 [user@localhost ~]$ 
 ```
 
-I suspect that the concurrency between gpg and pcsc where the root of the issue, telling gpg to behave because the device is shared with pcsc solved the issue.
+I suspect that the concurrency between gpg and pcsc where the root of the issue, telling gpg to behave because the device is shared with pcsc solved the issue, and maybe that's your case as well.
