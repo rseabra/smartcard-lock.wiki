@@ -4,7 +4,9 @@
 
 No, as long as your system and GNOME recognize that there is a smartcard installed, the extension will follow it's inserted status and request GNOME to lock on any smartcard that is removed.
 
-I actually use pam_yubico in challenge-response mode as described in https://fedoramagazine.org/how-to-use-a-yubikey-with-fedora-linux/
+The extension has been tested with a login that doesn't have any smartcard configuration at all, it's just there and when it isn't... logout.
+
+I personally use pam_yubico in challenge-response mode as described in https://fedoramagazine.org/how-to-use-a-yubikey-with-fedora-linux/
 
 ## How do I check whether a smartcard is seen as present?
 
